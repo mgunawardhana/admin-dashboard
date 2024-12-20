@@ -38,6 +38,7 @@ import SpaceShip from "examples/Icons/SpaceShip";
 import CustomerSupport from "examples/Icons/CustomerSupport";
 import CreditCard from "examples/Icons/CreditCard";
 import Cube from "examples/Icons/Cube";
+import Forms from "./layouts/Forms";
 
 const routes = [
   {
@@ -65,6 +66,15 @@ const routes = [
     route: "/billing",
     icon: <CreditCard size="12px" />,
     component: <Billing />,
+    noCollapse: true,
+  },
+  {
+    type: "collapse",
+    name: "Forms",
+    key: "forms",
+    route: "/forms",
+    icon: <Cube size="12px" />,
+    component: <Forms />,
     noCollapse: true,
   },
   { type: "title", title: "Account Pages", key: "account-pages" },
